@@ -8,7 +8,7 @@ The core of Ares V, originally known simply as the Cargo Launch Vehicle (CaLV), 
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|
 |---|---|---|---|
-|Ares I       | 1x SRB          |                | 1x J-2X |
+|Ares I       | 1x 5 Seg SRB    |                | 1x J-2X |
 |Ares IV      | 5x RS-25        | 2x 5 Seg SRB   | 1x J-2X |
 |Ares V (2005)| 5m Diam; 40m Core Tank; 5x RS-25 | 2x 5 Seg SRB | 5m EDS (2x J-2S) |
 |Ares V (2006)| 6.25m Diam; 41m Core Tank; 5x RS-68 | 2x 5 Seg SRB   | 5m EDS (1x J-2X) |
@@ -20,12 +20,11 @@ SLS is an evolution of the Ares I and V combined into a single heavy launch vehi
 
 |Launch Vehicle|First Stage|Boosters|Second Stage|
 |---|---|---|---|
-|Block 1  | 5m SLS Core; 4x RS-25 | 2x STS Typhoon    | ICPS |
-|Block 1B | SLS Core            | 2x STS Typhoon      | EUS  |
-|Block 2  | SLS Core            | 2x Pyrios LFB (TBD) | EDS  |
+|Block 1  | 5m SLS Core; 4x RS-25 | 2x 5 Seg SRB | ICPS |
+|Block 1B | SLS Core            | 2x 5 Seg SRB | EUS  |
 
 ## Direct
-The Direct Shuttle Derivative proposal (not to be confused with Mars Direct), proposed as an alternative to Ares, uses a shuttle external tank as the core powered by three or four Space Shuttle Main Engines (SSME) and augmented by a pair of four-segment SRBs, while the Jupiter Upper Stage features up to six RL-10 engines.  Procedural Fairings mod is recommended for shaping the interstage fairings correctly.
+The Direct Shuttle Derivative proposal (not to be confused with Mars Direct), proposed as an alternative to Ares, uses a shuttle external tank as the core powered by three or four Space Shuttle Main Engines (SSME) and augmented by a pair of four-segment SRBs, while the Jupiter Upper Stage features up to six RL-10 engines.
 
 Jupiter uses a three number designation Jupiter-xyz, where:
 * x = Number of cryogenic stages to orbit
