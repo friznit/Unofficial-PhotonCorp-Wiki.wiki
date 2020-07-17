@@ -2,7 +2,7 @@ Minotaur-C (for "Commercial"), previously known as Taurus, is a Pegasus rocket w
 
 ## Variants
 |Number|First Stage|Second Stage|Third Stage|Fairing|Fourth Stage|Fifth Stage|
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 |1  |TU-903|Orion-50ST|Orion-50T|1.6m|Orion-38||
 |2  |Castor-120|Orion-50ST|Orion-50T|2.34m|||
 |3  |Castor-120|Orion-50SXLT|Orion-50XLT||Star-37FM|Star-37|
