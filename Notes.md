@@ -16,6 +16,6 @@
 ### OmegA
 
 # Spacecraft
-ORBCOMM LEO comms satellites
-OrbView, GeoEye, Earlybird imaging satellites
-LEOStar-1,-2,-3 science & environment satellite platform (e.g. TESS, GALEX & Dawn)
+* ORBCOMM LEO comms satellites
+* OrbView, GeoEye, Earlybird imaging satellites
+* LEOStar-1,-2,-3 science & environment satellite platform (e.g. TESS, GALEX & Dawn)
