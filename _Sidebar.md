@@ -1,11 +1,11 @@
 ### Launch Vehicles
 - - - -
-* [Minotaur 1](Minotaur 1)
-* [Minotaur C](Proton)
-* [Antares](Vostok)
-* [Pegasus](Kosmos)
-* [OmegA](Zenit)
-* [SRB-X](Soyuz)
+* [Minotaur 1](Minotaur)
+* [Minotaur C](MinotaurC)
+* [Antares](Antares)
+* [Pegasus](Pegasus)
+* [OmegA](OmegA)
+* [SRB-X](SRB-X)
 
 ### Companion Mods
 - - - -
