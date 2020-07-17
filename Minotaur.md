@@ -12,3 +12,5 @@ Minotaur is a civilian satellite launch system using refurbished ICBM components
 |Minotaur IV|SR-118|SR-119|SR-120|Orion-38|HAPS|
 |Minotaur V|SR-118|SR-119|SR-120|Star-48BV|Star-37FM|
 |Minotaur VI|SR-118|SR-118|SR-119|SR-120|Star-48BV|
+
+## Basic Build Guide
