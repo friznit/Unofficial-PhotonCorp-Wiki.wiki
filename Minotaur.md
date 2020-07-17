@@ -1,4 +1,3 @@
-## Background
 Minotaur is a civilian satellite launch system using refurbished ICBM components.
 * Minotaur I uses a combination of stages from Taurus launchers and Minuteman missiles. The first two stages are from a Minuteman II (M55A1 and SR19) and the upper stages are an Orion 50XL and Orion 38. An optional HAPS fifth stage is used for trim and payload deployment.
 * Minotaur IV is a refurbished Peacekeeper (MX) missile with an Orion 38 fourth stage.
