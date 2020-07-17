@@ -1,6 +1,6 @@
 ### Launch Vehicles
 - - - -
-* [Minotaur 1](Sputnik)
+* [Minotaur 1](Minotaur 1)
 * [Minotaur C](Proton)
 * [Antares](Vostok)
 * [Pegasus](Kosmos)
