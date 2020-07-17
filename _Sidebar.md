@@ -1,6 +1,7 @@
 ### Launch Vehicles
 - - - -
 * [Minotaur](Minotaur)
+* [Minotaur C](Minotaur-C)
 * [Antares](Antares)
 * [Pegasus](Pegasus)
 * [OmegA](OmegA)
