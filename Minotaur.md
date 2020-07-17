@@ -4,7 +4,6 @@ Minotaur is a civilian satellite launch system using refurbished ICBM components
 * Minotaur IV is a refurbished Peacekeeper (MX) missile with an Orion 38 fourth stage.
 * Minotaur V is a five-stage evolution using STAR Solid Rocket Motors for the fourth and fifth stages.
 * Minotaur VI adds an additional SR-118 lower stage to the Minotaur IV and an optional STAR SRM for high energy trajectory missions.
-* Minotaur-C (for "Commercial"), previously known as Taurus, is a Pegasus rocket with a larger fairing on top of a Castor 120, which is a civilian variant of the MX missile's SR-118
 
 ## Variants
 
@@ -14,4 +13,3 @@ Minotaur is a civilian satellite launch system using refurbished ICBM components
 |Minotaur IV|SR-118|SR-119|SR-120|Orion-38|HAPS|
 |Minotaur V|SR-118|SR-119|SR-120|Star-48BV|Star-37FM|
 |Minotaur VI|SR-118|SR-118|SR-119|SR-120|Star-48BV|
-|Minotaur-C|Castor-120|Orion-50|Orion-50|Orion-38|Star-37|
