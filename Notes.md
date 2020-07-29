@@ -3,7 +3,7 @@
 * 4 Segment = STS
 * 5 Segment = Ares 1; SLS Block 1
 
-- [ ] [Magnum](http://www.astronautix.com/m/magnumhllv.html) B 2x Shuttle SRB or Liquid Flyback Booster (LFBB); S1 5,25m dia x 33m LH2/OX 2-4x SSME (Basically Ares V with LFBB)
+[Magnum](http://www.astronautix.com/m/magnumhllv.html) B 2x Shuttle SRB or Liquid Flyback Booster (LFBB); S1 5,25m dia x 33m LH2/OX 2-4x SSME (Basically Ares V with LFBB)
 
 ### Minotaur 1
 
