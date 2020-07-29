@@ -8,10 +8,6 @@ Originally known as Taurus II, Antares combines elements of Orbital ATK's Pegasu
 |Antares 232+|2x RD-181      |Castor 30XL|Star-48BV|
 
 ## Basic Build Guide
-From top to bottom
-
-The Castor 30 upper stage is from BDB.  Use 3x white Restock FL-TX1800 liquid fuel tanks tweakscaled to 2.5m diameter for the core.  An upside down Proc Fairing can be used as an engine fairing.
-
 Variants are designated by a three digit number denoting the first stage (Block 1 or 2), second stage SRB type and third stage OAM. A + signifies optimisations to the Block 2 and Castor XL upper stage.
 
 ### Third Stage
